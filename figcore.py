@@ -44,7 +44,7 @@ RENDER_LOCK = threading.RLock()
 
 MM = 1 / 25.4
 VERSION = 1
-APP_VERSION = '1.16'
+APP_VERSION = '1.17'
 
 # ------------------------------------------------------------------------------------------------ defaults
 PALETTES = {
@@ -182,7 +182,7 @@ def default_settings():
         version=VERSION,
         figure=dict(width_mm=88.0, height_mm=60.0, font='Arial', label_pt=7.0, tick_pt=6.5, legend_pt=6.5, note_pt=6.0,
                     axes_lw=0.5, line_lw=0.9, marker_size=3.8, marker_alpha=1.0, point_size=2.2, point_alpha=0.45, jitter=0.0, capsize=1.5,
-                    frame_top=False, frame_right=False, mirror_ticks=False, tick_dir='out', grid=False,
+                    frame_top=True, frame_right=True, mirror_ticks=False, tick_dir='out', grid=False,
                     letter='', letter_pt=8.0, letter_x=-0.15, dpi=600),
         sources={}, layers=[],
         x=axis_default(), y=axis_default(), y2=axis_default(),

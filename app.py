@@ -1048,8 +1048,8 @@ with tabs[2]:
     F = cfg['figure']
     with st.expander(ui('**枠と目盛り**', '**Frame and ticks**'), expanded=True):
         c1, c2, c3 = st.columns([0.3, 0.3, 0.4])
-        F['frame_top'] = W(c1.checkbox, ui('上の枠線', 'Top frame line'), 'F|ftop', F.get('frame_top', False))
-        F['frame_right'] = W(c2.checkbox, ui('右の枠線', 'Right frame line'), 'F|fright', F.get('frame_right', False),
+        F['frame_top'] = W(c1.checkbox, ui('上の枠線', 'Top frame line'), 'F|ftop', F.get('frame_top', True))
+        F['frame_right'] = W(c2.checkbox, ui('右の枠線', 'Right frame line'), 'F|fright', F.get('frame_right', True),
                              help=ui('第 2 縦軸を使うときは、右の枠は第 2 縦軸の線になります。', 'With a second y axis, the right frame is the line of that axis.'))
         with c3:
             F['tick_dir'] = S(ui('目盛りの向き', 'Tick direction'), 'F|tdir', ['out', 'in'], F.get('tick_dir', 'out'), fmt=lambda v: {'out': ui('外向き', 'Outward'), 'in': ui('内向き', 'Inward')}[v])
